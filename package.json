@@ -4,17 +4,26 @@
   "description": "RDS MySQL database with secure firewall configuration, encryption, multi AZ, backup enabled, and alerting",
   "author": "Michael Wittig <michael@widdix.de>",
   "license": "Apache-2.0",
-  "bundledDependencies": ["@cfn-modules/rds-instance"],
-  "keywords": ["cfn-modules", "cfn-modules:ExposeName", "cfn-modules:ExposeDnsName"],
+  "bundledDependencies": [
+    "@cfn-modules/rds-instance"
+  ],
+  "keywords": [
+    "cfn-modules",
+    "cfn-modules:ExposeName",
+    "cfn-modules:ExposeDnsName"
+  ],
   "homepage": "https://github.com/cfn-modules",
   "bugs": {
     "url": "https://github.com/cfn-modules/rds-mysql/issues"
   },
   "repository": {
-    "type" : "git",
-    "url" : "https://github.com/cfn-modules/rds-mysql.git"
+    "type": "git",
+    "url": "https://github.com/cfn-modules/rds-mysql.git"
   },
   "dependencies": {
-    "@cfn-modules/rds-instance": "^1.5.0"
-  }
+    "@cfn-modules/rds-instance": "^1.7.1"
+  },
+  "bundleDependencies": [
+    "@cfn-modules/rds-instance"
+  ]
 }
